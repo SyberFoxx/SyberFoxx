@@ -57,7 +57,7 @@ Six public projects, ~420 commits and 57 tagged releases since October. All of t
 		 Featured Projects
 </h1> 
 
-<img align="right" src="https://github.com/SyberFoxx/SyberFoxx/blob/main/assets/showcase-opt.webp?raw=true" width="460"/>
+<img align="right" src="https://raw.githubusercontent.com/SyberFoxx/SyberFoxx/main/assets/showcase-opt.webp" width="460"/>
 
 ### 🎮 [mh-overlay](https://github.com/SyberFoxx/mh-overlay) — Native Linux overlay for Monster Hunter
 **Rust • X11 • Process memory • AppImage** · Apache-2.0 · 18 releases
