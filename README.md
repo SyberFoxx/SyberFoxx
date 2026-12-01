@@ -24,7 +24,7 @@ Six public projects, ~420 commits and 57 tagged releases since October. All of t
   * **[National Filling Corp](https://nfc-admin-panel-rust.vercel.app/login) & [Lumentrack](https://www.lumentrack.com/)** — Next.js/React/TypeScript frontend architecture and UI/UX performance work.
   * **[Calle Flora Hotel](https://www.calleflorahotel.com/) & [Superseil](https://www.superseil.com/)** — backend logic, REST APIs and database scaling (PostgreSQL/SQL).
 * 🎓 **Education:** Systems Engineering — Universidad Nacional Experimental Rómulo Gallegos (UNERG), Venezuela.
-* 🐧 **Daily driver:** Nobara Linux, KDE Plasma 6 with a Quickshell bar I wrote myself.
+* 🐧 **Daily driver:** Ryoku Linux on the CachyOS kernel, with a Quickshell bar I wrote myself.
 * 💡 **Fun fact:** I read the Monster Hunter memory space for fun. The overlay in my pinned repos is the result.
 
 <br clear="right"/>
