@@ -1,0 +1,42 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="520" height="200" viewBox="0 0 520 200" role="img" aria-label="SyberFoxx — public work by the numbers: 6 projects, 420 commits, 57 releases, 5 CI pipelines">
+  <defs>
+    <linearGradient id="edge" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#e6b45e"/>
+      <stop offset="55%" stop-color="#8f7a3f"/>
+      <stop offset="100%" stop-color="#2b2f3a"/>
+    </linearGradient>
+  </defs>
+
+  <rect x="0.5" y="0.5" width="519" height="199" rx="12" fill="#15171c" stroke="#2b2f3a"/>
+  <rect x="0.5" y="0.5" width="519" height="3" rx="1.5" fill="url(#edge)"/>
+
+  <text x="24" y="40" font-family="Verdana,DejaVu Sans,sans-serif" font-size="13" font-weight="bold" fill="#e6b45e" letter-spacing="2">PUBLIC WORK · OCT–DEC 2026</text>
+  <text x="24" y="62" font-family="Verdana,DejaVu Sans,sans-serif" font-size="11" fill="#7d8590">All six shipped with CI, tagged releases and their own documentation.</text>
+
+  <g font-family="Verdana,DejaVu Sans,sans-serif">
+    <text x="24" y="110" font-size="30" font-weight="bold" fill="#e6b45e">6</text>
+    <text x="24" y="128" font-size="10" fill="#9aa4b2" letter-spacing="1">PROJECTS</text>
+
+    <text x="150" y="110" font-size="30" font-weight="bold" fill="#c9d1d9">420</text>
+    <text x="150" y="128" font-size="10" fill="#9aa4b2" letter-spacing="1">COMMITS</text>
+
+    <text x="286" y="110" font-size="30" font-weight="bold" fill="#c9d1d9">57</text>
+    <text x="286" y="128" font-size="10" fill="#9aa4b2" letter-spacing="1">RELEASES</text>
+
+    <text x="400" y="110" font-size="30" font-weight="bold" fill="#c9d1d9">5</text>
+    <text x="400" y="128" font-size="10" fill="#9aa4b2" letter-spacing="1">CI PIPELINES</text>
+  </g>
+
+  <line x1="24" y1="146" x2="496" y2="146" stroke="#2b2f3a"/>
+
+  <g font-family="Verdana,DejaVu Sans,sans-serif" font-size="11" fill="#9aa4b2">
+    <text x="24" y="170">Rust</text>
+    <text x="76" y="170">Go</text>
+    <text x="112" y="170">Dart</text>
+    <text x="162" y="170">TypeScript</text>
+    <text x="252" y="170">Svelte</text>
+    <text x="316" y="170">Tauri</text>
+    <text x="374" y="170">Wayland</text>
+    <text x="448" y="170">Linux</text>
+  </g>
+</svg>

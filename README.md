@@ -101,9 +101,16 @@ Six public projects, ~420 commits and 57 tagged releases since October. All of t
 </h1> 
 
 <p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=SyberFoxx&show_icons=true&title_color=e6b45e&icon_color=e6b45e&text_color=c9d1d9&bg_color=15171c&border_color=2b2f3a" height="175" />
-  &nbsp;&nbsp;
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=SyberFoxx&layout=compact&title_color=e6b45e&text_color=c9d1d9&bg_color=15171c&border_color=2b2f3a" height="175" />
+  <img src="https://raw.githubusercontent.com/SyberFoxx/SyberFoxx/main/assets/hunter-card.svg" width="520" alt="Public work by the numbers: 6 projects, 420 commits, 57 releases, 5 CI pipelines" />
+</p>
+
+<p align="center">
+  <a href="https://github.com/SyberFoxx/mh-overlay"><img src="https://img.shields.io/github/v/release/SyberFoxx/mh-overlay?label=mh-overlay&color=e6b45e" alt="mh-overlay release" /></a>
+  <a href="https://github.com/SyberFoxx/gamehost"><img src="https://img.shields.io/github/v/release/SyberFoxx/gamehost?label=gamehost&color=e6b45e" alt="gamehost release" /></a>
+  <a href="https://github.com/SyberFoxx/downlink"><img src="https://img.shields.io/github/v/release/SyberFoxx/downlink?label=downlink&color=e6b45e" alt="downlink release" /></a>
+  <a href="https://github.com/SyberFoxx/nerea"><img src="https://img.shields.io/github/v/release/SyberFoxx/nerea?label=nerea&color=e6b45e" alt="nerea release" /></a>
+  <a href="https://github.com/SyberFoxx/mihari"><img src="https://img.shields.io/github/v/release/SyberFoxx/mihari?label=mihari&color=e6b45e" alt="mihari release" /></a>
+  <a href="https://github.com/SyberFoxx/GE_Prices"><img src="https://img.shields.io/github/last-commit/SyberFoxx/GE_Prices?label=GE_Prices&color=e6b45e" alt="GE_Prices last commit" /></a>
 </p>
 
 ---
